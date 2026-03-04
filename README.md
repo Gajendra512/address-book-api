@@ -28,7 +28,8 @@ The API allows users to:
 
 ### 1. Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/address-book-api.git
+git clone https://github.com/Gajendra512/address-book-api
+
 cd address-book-api
 
 ### 2. Create a virtual environment
