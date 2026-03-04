@@ -1,4 +1,0 @@
-2026-03-04 16:43:09 | INFO     | app.main — Starting Address Book API — initializing database...
-2026-03-04 16:43:09 | INFO     | app.db.database — Database tables verified/created at /home/gajendra/personal/projects/address_book_application/address_book_api/address_book/address_book.db
-2026-03-04 16:43:09 | INFO     | app.main — Database initialized successfully.
-2026-03-04 16:43:41 | INFO     | app.main — Shutting down Address Book API.
